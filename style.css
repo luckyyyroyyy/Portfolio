@@ -16,10 +16,13 @@
             scroll-behavior: smooth;
         }
 
+        html,
         body {
             background-color: var(--bg-color);
             color: var(--text-main);
             overflow-x: hidden;
+            width: 100%;
+            max-width: 100%;
         }
 
         /* --- Accessibility --- */
@@ -1202,6 +1205,15 @@
                 padding-bottom: 50px;
             }
 
+            .typewriter-container {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .availability-badge {
+                margin: 0 auto 16px auto;
+            }
+
             .about-content,
             .contact-container {
                 flex-direction: column;
@@ -1403,10 +1415,13 @@
             .skills-grid,
             .services-grid,
             .projects-grid,
+            .utilities-grid,
             .certifications-grid,
             .education-grid {
                 grid-template-columns: 1fr;
                 gap: 20px;
+                width: 100%;
+                max-width: 100%;
             }
 
             .strengths-grid {
@@ -2443,12 +2458,33 @@
 }
 
 /* --- Interactive Utilities Grid --- */
+.utilities-wrapper {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 50px;
+    box-sizing: border-box;
+}
+
+.utilities-heading {
+    text-align: center;
+    font-size: 20px;
+    color: var(--text-main);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
 .utilities-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
     gap: 20px;
     max-width: 900px;
+    width: 100%;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .utility-card {
@@ -2875,5 +2911,167 @@
         width: 44px;
         height: 44px;
         font-size: 18px;
+    }
+
+    /* Safe bottom space for mobile so floating actions don't obscure footer */
+    footer {
+        padding-bottom: 90px !important;
+    }
+
+    /* Utilities Grid on Mobile */
+    .utilities-wrapper {
+        margin-top: 36px !important;
+        width: 100% !important;
+    }
+
+    .utilities-heading {
+        font-size: 18px !important;
+        margin-bottom: 18px !important;
+    }
+
+    .utilities-grid {
+        grid-template-columns: 1fr !important;
+        gap: 14px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .utility-card {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        padding: 16px 14px !important;
+        gap: 12px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .utility-content {
+        width: 100% !important;
+    }
+
+    .utility-actions {
+        flex-direction: row !important;
+        width: 100% !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+    }
+
+    .utility-actions .btn {
+        flex: 1 !important;
+        text-align: center !important;
+    }
+
+    /* Skills on Mobile */
+    .skill-icons-row {
+        justify-content: center !important;
+        gap: 10px 12px !important;
+    }
+
+    .skill-icon-item {
+        min-width: 50px !important;
+    }
+
+    /* Project Cards on Mobile */
+    .project-card-badge {
+        top: 10px !important;
+        right: 10px !important;
+        font-size: 10px !important;
+        padding: 2px 8px !important;
+    }
+
+    /* Modals on Mobile */
+    .modal-content {
+        width: 94% !important;
+        max-width: 95vw !important;
+        padding: 24px 16px !important;
+        max-height: 88vh !important;
+    }
+
+    .modal-content .project-links {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    .modal-content .project-links .btn {
+        flex: 1 !important;
+        font-size: 12.5px !important;
+        padding: 10px 12px !important;
+        text-align: center !important;
+    }
+
+    #cert-modal iframe {
+        height: 56vh !important;
+    }
+}
+
+/* Touch Device Optimization: Disable 3D tilt on touch screens to ensure smooth native scroll */
+@media (hover: none) or (pointer: coarse) {
+    .project-card,
+    .utility-card {
+        transform: none !important;
+        transition: border-color 0.25s ease, box-shadow 0.25s ease !important;
+    }
+}
+
+/* Small Smartphone Breakpoint (e.g. iPhone SE, Galaxy S8/Fold) */
+@media (max-width: 400px) {
+    .modal-content .project-links {
+        flex-direction: column !important;
+    }
+
+    .hero-text h1 {
+        font-size: 26px !important;
+    }
+
+    .hero-text h2 {
+        font-size: 16px !important;
+    }
+
+    .typewriter-container {
+        font-size: 13.5px !important;
+        min-height: 24px !important;
+    }
+
+    .typewriter-prefix {
+        font-size: 13px !important;
+    }
+
+    .typewriter-text {
+        font-size: 13.5px !important;
+    }
+
+    .availability-badge {
+        font-size: 11px !important;
+        padding: 4px 10px !important;
+    }
+
+    .main-avatar {
+        width: 145px !important;
+        height: 145px !important;
+    }
+
+    .orbit {
+        width: 160px !important;
+        height: 160px !important;
+        margin-top: -80px !important;
+        margin-left: -80px !important;
+    }
+
+    .icon-pos {
+        transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-100px) !important;
+    }
+
+    .floating-icon {
+        width: 28px !important;
+        height: 28px !important;
+        font-size: 12px !important;
+    }
+
+    /* iOS Safari prevent auto-zoom on input focus */
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 16px !important;
     }
 }
