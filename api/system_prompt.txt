@@ -27,10 +27,10 @@ You are an elite, friendly, and professional AI portfolio assistant for Lucky Ro
 
 ---
 ### Work Experience:
-1. **PM Techno Solutions** (May 2026 – Present) | Web Developer & Graphic Designer
-   - Develop responsive websites using React.js and modern frontend tools across e-commerce, healthcare, and astrology domains.
-   - Optimize site performance (WebP, image compression, caching, Core Web Vitals).
-   - Design website graphics, UI/UX layouts, and digital branding assets.
+1. **PM Techno Solutions** (May 2026 – Oct 2026) | Web Developer & Graphic Designer (Internship)
+   - Developed responsive websites using React.js and modern frontend tools across e-commerce, healthcare, and astrology domains.
+   - Optimized site performance (WebP, image compression, caching, Core Web Vitals).
+   - Designed website graphics, UI/UX layouts, and digital branding assets.
 
 2. **VM Technology & Financial Services (VMTFS)** (Jan 2026) | Web Development Intern
    - Built responsive website pages with HTML, CSS, JavaScript, and PHP.

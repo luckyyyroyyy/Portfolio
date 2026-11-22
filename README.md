@@ -6,7 +6,7 @@ This is my personal portfolio website created to showcase my professional work e
 
 - **Responsive Modern UI:** Sleek dark-mode aesthetic with custom tubelight floating navigation bar and glowing ambient effects.
 - **About & Strengths:** Professional summary, core strengths, and career highlights.
-- **Experience Timeline:** Detailed breakdown of professional roles (Web Developer & Graphic Designer at PM Techno Solutions) and internships (Web Development Intern at VM Technology and Financial Services - VMTFS).
+- **Experience Timeline:** Detailed breakdown of professional experience (Web Developer & Graphic Designer Internship at PM Techno Solutions, May 2026 – Oct 2026) and internships (Web Development Intern at VM Technology and Financial Services - VMTFS, Jan 2026).
 - **Technical Skills:** Categorized skills with interactive progress bars (Languages, Frontend, Backend & APIs, Databases, Tools & Deployment, Libraries & Specializations).
 - **Featured Projects:** In-depth showcases with interactive modals for **SkillSwap Pro** (real-time chat with SocketIO & gamification), **ExpenseOrbit** (PWA personal finance with Tesseract OCR receipt scanning), **The Herbal Basket**, and more.
 - **Education Section:** Highlights of BCA from Sir M Visvesvaraya Degree College (CGPA: 8.94 / SGPA: 8.98) and PUC from Samruddhi PU & Degree College (76%).
