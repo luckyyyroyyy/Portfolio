@@ -2324,6 +2324,11 @@
 .icon-container.optimization { color: #10B981; }
 .icon-container.uiux { color: #EC4899; }
 .icon-container.seo { color: #3B82F6; }
+.icon-container.ts { color: #3178C6; }
+.icon-container.postgres { color: #336791; }
+.icon-container.cicd { color: #F05032; }
+.icon-container.pytest { color: #0A9EDC; }
+.icon-container.auth { color: #10B981; }
 
 .progress.react { background: #61DAFB; }
 .progress.tailwind { background: #06B6D4; }
@@ -2333,6 +2338,191 @@
 .progress.figma { background: #F24E1E; }
 .progress.optimization { background: #10B981; }
 .progress.uiux { background: #EC4899; }
+.progress.postgres { background: #336791; }
+.progress.docker { background: #2496ed; }
+.progress.pytest { background: #0A9EDC; }
+
+/* --- Availability Pulsing Badge --- */
+.availability-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #10b981;
+    margin-bottom: 18px;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.12);
+    backdrop-filter: blur(8px);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #10b981;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 0 10px #10b981;
+}
+
+.status-dot::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: rgba(16, 185, 129, 0.4);
+    animation: pulseRing 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes pulseRing {
+    0% { transform: scale(0.6); opacity: 0.9; }
+    100% { transform: scale(1.6); opacity: 0; }
+}
+
+/* --- Typewriter Effect --- */
+.typewriter-container {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 14px;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    min-height: 28px;
+}
+
+.typewriter-prefix {
+    color: var(--text-muted);
+}
+
+.typewriter-text {
+    color: var(--primary-red);
+    font-weight: 600;
+    text-shadow: 0 0 15px rgba(255, 0, 51, 0.35);
+}
+
+.typewriter-cursor {
+    color: var(--primary-red);
+    font-weight: 700;
+    animation: blinkCursor 0.8s infinite;
+}
+
+@keyframes blinkCursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* --- Project Card Badge & 3D Tilt --- */
+.project-card {
+    position: relative;
+    transition: transform 0.25s ease-out, box-shadow 0.25s ease-out, border-color 0.25s ease-out;
+}
+
+.project-card-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: rgba(255, 0, 51, 0.15);
+    border: 1px solid rgba(255, 0, 51, 0.4);
+    color: var(--primary-red);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    z-index: 3;
+    backdrop-filter: blur(6px);
+}
+
+/* --- Interactive Utilities Grid --- */
+.utilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.utility-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+}
+
+.utility-card:hover {
+    border-color: rgba(255, 0, 51, 0.4);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4), 0 0 20px rgba(255, 0, 51, 0.1);
+}
+
+.utility-content h4 {
+    font-size: 16px;
+    color: var(--text-main);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.utility-content p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.45;
+    margin-bottom: 10px;
+}
+
+.utility-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.utility-tags span {
+    font-size: 11px;
+    padding: 2px 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+    color: var(--text-muted);
+}
+
+.utility-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.utility-gh-link {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    transition: 0.2s ease;
+}
+
+.utility-gh-link:hover {
+    color: var(--primary-red);
+    background: rgba(255, 0, 51, 0.15);
+}
 
 /* --- Side Navigation Menu Bar (Mobile Mode Only) --- */
 .sidebar-toggle,

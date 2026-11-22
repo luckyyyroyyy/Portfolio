@@ -148,45 +148,51 @@ revealElements.forEach(element => {
 const projectsData = {
     'skill-swap': {
         title: 'SkillSwap Pro',
-        desc: 'A full-stack skill-sharing platform connecting users based on skills they offer and want to learn. Features user authentication, profile management, automated skill matching, real-time user communication using Flask-SocketIO, gamification (XP, levels, badges, reputation), and review systems for building trust.',
+        desc: 'A full-stack real-time skill-sharing platform connecting users based on skills they offer and want to learn. Architected with Flask and Flask-SocketIO for bidirectional live messaging, automated skill-matching algorithms, and a gamified reputation system (XP, levels, achievement badges) with user reviews.',
         img: 'images/skillswap.webp',
         tech: ['Python', 'Flask', 'SQLite', 'Flask-SocketIO', 'JavaScript', 'Tailwind CSS', 'Jinja2'],
-        github: 'https://github.com/luckyyyroyyy/Skill-Swap.git'
+        github: 'https://github.com/luckyyyroyyy/Skill-Swap.git',
+        demo: 'https://github.com/luckyyyroyyy/Skill-Swap.git'
     },
     'expense-tracker': {
         title: 'ExpenseOrbit',
-        desc: 'A full-stack personal finance application for managing expenses, income, budgets, subscriptions, and savings goals. Features automatic merchant-based expense categorization, receipt data extraction with Tesseract OCR, visual spending charts with Matplotlib, PDF exports, and Progressive Web App (PWA) offline support with background sync.',
+        desc: 'A full-stack Progressive Web App (PWA) for automated personal finance tracking. Features automated merchant categorization, receipt image data extraction using Tesseract OCR, dynamic spending analytics visualizer using Matplotlib, exportable PDF reports, and offline support with background synchronization.',
         img: 'images/expenses tracker.webp',
         tech: ['Python', 'Flask', 'SQLite', 'JavaScript', 'HTML5', 'CSS3', 'PWA', 'Tesseract OCR', 'Matplotlib'],
-        github: 'https://github.com/luckyyyroyyy/Expense-tracker-pro.git'
+        github: 'https://github.com/luckyyyroyyy/Expense-tracker-pro.git',
+        demo: 'https://github.com/luckyyyroyyy/Expense-tracker-pro.git'
     },
     'herbal-basket': {
         title: 'The Herbal Basket',
-        desc: 'A full-featured e-commerce platform for herbal and organic products. Includes a shopping cart, secure checkout process integrated with Stripe API, inventory management, and an admin dashboard.',
+        desc: 'A full-featured e-commerce platform for herbal and organic products. Engineered with dynamic shopping cart state management, secure payment checkout integration via Stripe API, relational inventory tracking, and an administrative order management dashboard.',
         img: 'images/herbal.webp',
         tech: ['Python', 'Flask', 'SQLite', 'Stripe API', 'HTML5', 'CSS3', 'JavaScript'],
-        github: 'https://github.com/luckyyyroyyy?tab=repositories'
+        github: 'https://github.com/luckyyyroyyy?tab=repositories',
+        demo: 'https://github.com/luckyyyroyyy?tab=repositories'
     },
     'student-management': {
         title: 'Student Management System',
-        desc: 'A robust web application built for educational institutions to manage student records, track attendance, handle grading workflows, and generate academic performance reports seamlessly.',
+        desc: 'An enterprise-style academic management platform built for educational institutions to manage student records, enforce role-based access control (RBAC), track daily attendance, manage grade books, and generate performance reports.',
         img: 'images/stumangsys.webp',
         tech: ['Python', 'Flask', 'SQLite', 'HTML5', 'CSS3', 'Bootstrap'],
-        github: 'https://github.com/luckyyyroyyy/Student-management-system.git'
+        github: 'https://github.com/luckyyyroyyy/Student-management-system.git',
+        demo: 'https://github.com/luckyyyroyyy/Student-management-system.git'
     },
     'weather-app': {
         title: 'Weather App',
-        desc: 'A dynamic weather application that provides real-time atmospheric data, multi-day forecasts, and interactive weather visualizations by integrating with external RESTful weather APIs.',
+        desc: 'A dynamic weather application providing real-time atmospheric metrics, multi-day weather forecasts, and interactive weather visualizations through asynchronous integration with external OpenWeatherMap RESTful APIs.',
         img: 'images/weather.webp',
         tech: ['Python', 'Flask', 'OpenWeatherMap API', 'JavaScript', 'CSS3'],
-        github: 'https://github.com/luckyyyroyyy/weather-app-api.git'
+        github: 'https://github.com/luckyyyroyyy/weather-app-api.git',
+        demo: 'https://github.com/luckyyyroyyy/weather-app-api.git'
     },
     'calculator': {
         title: 'Calculator Dashboard',
-        desc: 'A highly functional and responsive calculator utility application designed for quick mathematical operations with advanced features and a modern OLED-inspired user interface.',
+        desc: 'A functional, high-precision mathematical calculator utility with memory registers, responsive keyboard event bindings, and an OLED-inspired dark interface.',
         img: 'images/calculator.webp',
         tech: ['JavaScript', 'HTML5', 'CSS3', 'Python (Backend utility)'],
-        github: 'https://github.com/luckyyyroyyy/Calculator--python.git'
+        github: 'https://github.com/luckyyyroyyy/Calculator--python.git',
+        demo: 'https://github.com/luckyyyroyyy/Calculator--python.git'
     }
 };
 
@@ -197,10 +203,11 @@ const modalTitle = document.getElementById('modal-title');
 const modalDesc = document.getElementById('modal-desc');
 const modalTech = document.getElementById('modal-tech');
 const modalGithub = document.getElementById('modal-github');
-const projectCards = document.querySelectorAll('.project-card');
+const modalDemo = document.getElementById('modal-demo');
+const allProjectCards = document.querySelectorAll('.project-card, .utility-card');
 
 // Open Modal
-projectCards.forEach(card => {
+allProjectCards.forEach(card => {
     const detailBtn = card.querySelector('.btn-details');
     if (detailBtn) {
         detailBtn.addEventListener('click', (e) => {
@@ -253,6 +260,15 @@ projectCards.forEach(card => {
                 });
 
                 modalGithub.href = data.github;
+                if (modalDemo) {
+                    if (data.demo) {
+                        modalDemo.href = data.demo;
+                        modalDemo.style.display = 'inline-flex';
+                    } else {
+                        modalDemo.style.display = 'none';
+                    }
+                }
+
                 modalOverlay.classList.add('active');
                 document.body.style.overflow = 'hidden'; // Prevent background scrolling
             }
@@ -510,5 +526,64 @@ chatOptionBtns.forEach(btn => {
     btn.addEventListener('click', () => {
         const prompt = btn.getAttribute('data-prompt') || btn.textContent.trim();
         sendMessage(prompt);
+    });
+});
+
+// --- Typewriter Effect in Hero ---
+const typewriterText = document.getElementById('typewriter-text');
+if (typewriterText) {
+    const roles = [
+        'Scalable Full-Stack Web Applications',
+        'Real-Time Systems & REST APIs',
+        'High-Performance Frontend Architectures',
+        'Modern Python & React Solutions'
+    ];
+    let roleIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    let typingSpeed = 90;
+
+    function typeEffect() {
+        const currentRole = roles[roleIndex];
+        if (isDeleting) {
+            typewriterText.textContent = currentRole.substring(0, charIndex - 1);
+            charIndex--;
+            typingSpeed = 45;
+        } else {
+            typewriterText.textContent = currentRole.substring(0, charIndex + 1);
+            charIndex++;
+            typingSpeed = 90;
+        }
+
+        if (!isDeleting && charIndex === currentRole.length) {
+            typingSpeed = 2200; // Pause at end of text
+            isDeleting = true;
+        } else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+            typingSpeed = 400; // Pause before typing new text
+        }
+
+        setTimeout(typeEffect, typingSpeed);
+    }
+    typeEffect();
+}
+
+// --- 3D Card Tilt Micro-Interaction ---
+const tiltElements = document.querySelectorAll('.project-card, .utility-card');
+tiltElements.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -4;
+        const rotateY = ((x - centerX) / centerX) * 4;
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+    });
+
+    card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0)';
     });
 });

@@ -152,9 +152,18 @@
 
     <section id="home">
         <div class="hero-text">
+            <div class="availability-badge">
+                <span class="status-dot"></span>
+                <span>Available for Full-Time Roles & Opportunities</span>
+            </div>
             <h1>Hi, I'm Lucky Roy M</h1>
             <h2>Software Engineer | Full-Stack Developer</h2>
-            <p>BCA graduate with hands-on experience in web development, software projects, and professional internships. Skilled in React.js, Python, Flask, JavaScript, responsive web design, performance optimization, and creating user-focused digital solutions.</p>
+            <div class="typewriter-container">
+                <span class="typewriter-prefix">I engineer </span>
+                <span id="typewriter-text" class="typewriter-text"></span>
+                <span class="typewriter-cursor">|</span>
+            </div>
+            <p>BCA graduate and Software Engineer specializing in building scalable full-stack web applications. Hands-on experience developing robust solutions with Python, Flask, React.js, and modern APIs, focusing on clean architecture, performance optimization, and reliable digital experiences.</p>
             <div class="hero-buttons">
                 <a href="#projects" class="btn btn-primary">View Projects</a>
                 <button id="viewResumeBtn" class="btn btn-outline">View Resume</button>
@@ -359,8 +368,12 @@
                         <span>JavaScript</span>
                     </div>
                     <div class="skill-icon-item">
-                        <div class="icon-container php"><i class="fab fa-php"></i></div>
-                        <span>PHP</span>
+                        <div class="icon-container ts"><i class="fas fa-code"></i></div>
+                        <span>TypeScript</span>
+                    </div>
+                    <div class="skill-icon-item">
+                        <div class="icon-container sqlite"><i class="fas fa-database"></i></div>
+                        <span>SQL</span>
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container html"><i class="fab fa-html5"></i></div>
@@ -369,10 +382,6 @@
                     <div class="skill-icon-item">
                         <div class="icon-container css"><i class="fab fa-css3-alt"></i></div>
                         <span>CSS3</span>
-                    </div>
-                    <div class="skill-icon-item">
-                        <div class="icon-container sqlite"><i class="fas fa-database"></i></div>
-                        <span>SQL</span>
                     </div>
                 </div>
                 <div class="skill-bars">
@@ -383,15 +392,15 @@
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>JavaScript</span><span>85%</span></div>
+                        <div class="skill-bar-info"><span>JavaScript / TypeScript</span><span>85%</span></div>
                         <div class="progress-bar">
                             <div class="progress js" style="width: 85%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>PHP</span><span>78%</span></div>
+                        <div class="skill-bar-info"><span>SQL</span><span>84%</span></div>
                         <div class="progress-bar">
-                            <div class="progress php" style="width: 78%;"></div>
+                            <div class="progress sqlite" style="width: 84%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
@@ -448,42 +457,42 @@
 
             <!-- Backend & APIs -->
             <div class="skill-category">
-                <h3>Backend & APIs</h3>
+                <h3>Backend & Architecture</h3>
                 <div class="skill-icons-row">
                     <div class="skill-icon-item">
                         <div class="icon-container flask"><i class="fas fa-pepper-hot"></i></div>
                         <span>Flask</span>
                     </div>
                     <div class="skill-icon-item">
-                        <div class="icon-container socketio"><i class="fas fa-network-wired"></i></div>
-                        <span>SocketIO</span>
-                    </div>
-                    <div class="skill-icon-item">
                         <div class="icon-container api"><i class="fas fa-plug"></i></div>
                         <span>REST APIs</span>
                     </div>
                     <div class="skill-icon-item">
-                        <div class="icon-container php"><i class="fab fa-php"></i></div>
-                        <span>PHP</span>
+                        <div class="icon-container socketio"><i class="fas fa-network-wired"></i></div>
+                        <span>WebSockets</span>
+                    </div>
+                    <div class="skill-icon-item">
+                        <div class="icon-container auth"><i class="fas fa-shield-halved"></i></div>
+                        <span>JWT / Auth</span>
                     </div>
                 </div>
                 <div class="skill-bars">
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>Flask & Flask-SQLAlchemy</span><span>86%</span></div>
+                        <div class="skill-bar-info"><span>Python Backend & Flask</span><span>88%</span></div>
                         <div class="progress-bar">
-                            <div class="progress flask" style="width: 86%;"></div>
+                            <div class="progress flask" style="width: 88%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>REST APIs</span><span>88%</span></div>
+                        <div class="skill-bar-info"><span>RESTful API Architecture</span><span>88%</span></div>
                         <div class="progress-bar">
                             <div class="progress python" style="width: 88%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>Flask-SocketIO</span><span>80%</span></div>
+                        <div class="skill-bar-info"><span>WebSockets (Flask-SocketIO)</span><span>82%</span></div>
                         <div class="progress-bar">
-                            <div class="progress socketio" style="width: 80%;"></div>
+                            <div class="progress socketio" style="width: 82%;"></div>
                         </div>
                     </div>
                 </div>
@@ -491,11 +500,11 @@
 
             <!-- Databases -->
             <div class="skill-category">
-                <h3>Databases</h3>
+                <h3>Databases & Storage</h3>
                 <div class="skill-icons-row">
                     <div class="skill-icon-item">
-                        <div class="icon-container sqlite"><i class="fas fa-database"></i></div>
-                        <span>SQLite</span>
+                        <div class="icon-container postgres"><i class="fas fa-database"></i></div>
+                        <span>PostgreSQL</span>
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container mysql"><i class="fas fa-server"></i></div>
@@ -503,20 +512,20 @@
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container sqlite"><i class="fas fa-table"></i></div>
-                        <span>SQL Queries</span>
+                        <span>SQLite</span>
                     </div>
                 </div>
                 <div class="skill-bars">
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>SQLite</span><span>88%</span></div>
+                        <div class="skill-bar-info"><span>Relational DBs (PostgreSQL / MySQL)</span><span>84%</span></div>
                         <div class="progress-bar">
-                            <div class="progress sqlite" style="width: 88%;"></div>
+                            <div class="progress postgres" style="width: 84%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>MySQL</span><span>80%</span></div>
+                        <div class="skill-bar-info"><span>SQL Queries & Schema Design</span><span>86%</span></div>
                         <div class="progress-bar">
-                            <div class="progress mysql" style="width: 80%;"></div>
+                            <div class="progress sqlite" style="width: 86%;"></div>
                         </div>
                     </div>
                 </div>
@@ -524,23 +533,23 @@
 
             <!-- Tools & Deployment -->
             <div class="skill-category">
-                <h3>Tools & Deployment</h3>
+                <h3>DevOps, Cloud & Tools</h3>
                 <div class="skill-icons-row">
                     <div class="skill-icon-item">
-                        <div class="icon-container git"><i class="fab fa-git-alt"></i></div>
-                        <span>Git</span>
+                        <div class="icon-container docker"><i class="fab fa-docker"></i></div>
+                        <span>Docker</span>
                     </div>
                     <div class="skill-icon-item">
-                        <div class="icon-container github"><i class="fab fa-github"></i></div>
-                        <span>GitHub</span>
+                        <div class="icon-container git"><i class="fab fa-git-alt"></i></div>
+                        <span>Git & GitHub</span>
+                    </div>
+                    <div class="skill-icon-item">
+                        <div class="icon-container cicd"><i class="fas fa-gears"></i></div>
+                        <span>CI/CD</span>
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container vscode"><i class="fas fa-code"></i></div>
                         <span>VS Code</span>
-                    </div>
-                    <div class="skill-icon-item">
-                        <div class="icon-container vite"><i class="fas fa-bolt"></i></div>
-                        <span>Vite</span>
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container figma"><i class="fab fa-figma"></i></div>
@@ -549,21 +558,21 @@
                 </div>
                 <div class="skill-bars">
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>Git & GitHub</span><span>88%</span></div>
+                        <div class="skill-bar-info"><span>Git, GitHub & Workflows</span><span>88%</span></div>
                         <div class="progress-bar">
                             <div class="progress git" style="width: 88%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>VS Code & Vite</span><span>85%</span></div>
+                        <div class="skill-bar-info"><span>Docker & Containerization</span><span>80%</span></div>
                         <div class="progress-bar">
-                            <div class="progress vite" style="width: 85%;"></div>
+                            <div class="progress docker" style="width: 80%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>Figma (UI/UX)</span><span>80%</span></div>
+                        <div class="skill-bar-info"><span>Vercel / Cloud Deployment</span><span>86%</span></div>
                         <div class="progress-bar">
-                            <div class="progress figma" style="width: 80%;"></div>
+                            <div class="progress vite" style="width: 86%;"></div>
                         </div>
                     </div>
                 </div>
@@ -571,8 +580,12 @@
 
             <!-- Libraries & Specializations -->
             <div class="skill-category">
-                <h3>Libraries & Domains</h3>
+                <h3>Engineering & Testing</h3>
                 <div class="skill-icons-row">
+                    <div class="skill-icon-item">
+                        <div class="icon-container pytest"><i class="fas fa-vial-circle-check"></i></div>
+                        <span>Pytest / QA</span>
+                    </div>
                     <div class="skill-icon-item">
                         <div class="icon-container tesseract"><i class="fas fa-eye"></i></div>
                         <span>Tesseract OCR</span>
@@ -583,34 +596,30 @@
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container optimization"><i class="fas fa-gauge-high"></i></div>
-                        <span>Optimization</span>
+                        <span>Web Vitals</span>
                     </div>
                     <div class="skill-icon-item">
                         <div class="icon-container uiux"><i class="fas fa-palette"></i></div>
                         <span>UI/UX & Design</span>
                     </div>
-                    <div class="skill-icon-item">
-                        <div class="icon-container seo"><i class="fas fa-magnifying-glass-chart"></i></div>
-                        <span>SEO</span>
-                    </div>
                 </div>
                 <div class="skill-bars">
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>Performance & PageSpeed Optimization</span><span>88%</span></div>
+                        <div class="skill-bar-info"><span>PageSpeed & Core Web Vitals Optimization</span><span>90%</span></div>
                         <div class="progress-bar">
-                            <div class="progress optimization" style="width: 88%;"></div>
+                            <div class="progress optimization" style="width: 90%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>UI/UX & Graphic Design</span><span>85%</span></div>
+                        <div class="skill-bar-info"><span>Automated Testing & Debugging</span><span>82%</span></div>
                         <div class="progress-bar">
-                            <div class="progress uiux" style="width: 85%;"></div>
+                            <div class="progress pytest" style="width: 82%;"></div>
                         </div>
                     </div>
                     <div class="skill-bar-group">
-                        <div class="skill-bar-info"><span>Flask Ecosystem (Migrate, Login, WTF, Werkzeug)</span><span>82%</span></div>
+                        <div class="skill-bar-info"><span>Flask Ecosystem (SQLAlchemy, SocketIO, JWT)</span><span>86%</span></div>
                         <div class="progress-bar">
-                            <div class="progress flask" style="width: 82%;"></div>
+                            <div class="progress flask" style="width: 86%;"></div>
                         </div>
                     </div>
                 </div>
@@ -658,14 +667,16 @@
 
     <!-- Projects Section -->
     <section id="projects" class="reveal">
-        <h2 class="section-title">Featured Projects</h2>
+        <h2 class="section-title">Featured Engineering Projects</h2>
+        <p class="section-subtitle" style="text-align: center; color: var(--text-muted); max-width: 650px; margin: -25px auto 40px auto; font-size: 15px;">Full-stack architectures, real-time communications, automated workflows, and high-performance applications built from scratch.</p>
         <div class="projects-grid">
 
             <!-- SkillSwap Pro -->
             <div class="project-card reveal" data-id="skill-swap">
+                <div class="project-card-badge">Flagship Full-Stack</div>
                 <img src="images/skillswap.webp" alt="SkillSwap Pro" class="project-img" loading="lazy">
                 <h3>SkillSwap Pro</h3>
-                <p>A full-stack skill-sharing platform connecting users based on skills they offer and want to learn with real-time SocketIO chat and gamification.</p>
+                <p>Real-time skill-exchange platform featuring automated skill-matching, bidirectional WebSocket chat (Flask-SocketIO), user reputation, and gamification tiers.</p>
                 <div class="tech-stack">
                     <span class="tech-pill" style="color: #FFD43B;">Python</span>
                     <span class="tech-pill" style="color: #ffffff;">Flask</span>
@@ -683,9 +694,10 @@
 
             <!-- ExpenseOrbit -->
             <div class="project-card reveal" data-id="expense-tracker">
+                <div class="project-card-badge">PWA & OCR AI</div>
                 <img src="images/expenses tracker.webp" alt="ExpenseOrbit" class="project-img" loading="lazy">
                 <h3>ExpenseOrbit</h3>
-                <p>A full-stack personal finance application with automatic merchant categorization, Tesseract OCR receipt scanning, analytics charts, and PWA offline support.</p>
+                <p>Personal finance PWA with automated merchant classification, receipt data parsing via Tesseract OCR, dynamic spending analytics, and offline sync.</p>
                 <div class="tech-stack">
                     <span class="tech-pill" style="color: #FFD43B;">Python</span>
                     <span class="tech-pill" style="color: #ffffff;">Flask</span>
@@ -704,9 +716,10 @@
 
             <!-- The Herbal Basket -->
             <div class="project-card reveal" data-id="herbal-basket">
+                <div class="project-card-badge">E-Commerce</div>
                 <img src="images/herbal.webp" alt="The Herbal Basket" class="project-img" loading="lazy">
                 <h3>The Herbal Basket</h3>
-                <p>An e-commerce online store platform for organic and herbal goods featuring a shopping cart, Stripe payment gateway, and admin panel.</p>
+                <p>Full-stack e-commerce marketplace featuring real-time cart state management, Stripe payment gateway checkout, and a secure administration control panel.</p>
                 <div class="tech-stack">
                     <span class="tech-pill" style="color: #FFD43B;">Python</span>
                     <span class="tech-pill" style="color: #ffffff;">Flask</span>
@@ -724,9 +737,10 @@
 
             <!-- Student Management System -->
             <div class="project-card reveal" data-id="student-management">
+                <div class="project-card-badge">Enterprise Portal</div>
                 <img src="images/stumangsys.webp" alt="Student Management System" class="project-img" loading="lazy">
                 <h3>Student Management System</h3>
-                <p>A comprehensive web application for managing academic records, tracking attendance, handling grades, and generating reports.</p>
+                <p>Institutional record-keeping system with role-based access control (RBAC), automated attendance logging, grade book calculations, and PDF reporting.</p>
                 <div class="tech-stack">
                     <span class="tech-pill" style="color: #ffffff;">Flask</span>
                     <span class="tech-pill" style="color: #FFD43B;">Python</span>
@@ -741,43 +755,48 @@
                 </div>
             </div>
 
-            <!-- Weather App -->
-            <div class="project-card reveal" data-id="weather-app">
-                <img src="images/weather.webp" alt="Weather App" class="project-img" loading="lazy">
-                <h3>Weather App</h3>
-                <p>A dynamic weather application providing real-time meteorological conditions, forecasts, and live data via REST API.</p>
-                <div class="tech-stack">
-                    <span class="tech-pill" style="color: #FFD43B;">Python</span>
-                    <span class="tech-pill" style="color: #4FC08D;">REST API</span>
-                    <span class="tech-pill" style="color: #F7DF1E;">JavaScript</span>
-                </div>
-                <div class="project-links">
-                    <button class="btn btn-primary btn-details"
-                        style="padding: 8px 20px; font-size: 13px;">Details</button>
-                    <a href="https://github.com/luckyyyroyyy/weather-app-api.git" target="_blank" class="btn btn-outline"
-                        style="padding: 8px 20px; font-size: 13px;"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-
-            <!-- Calculator Dashboard -->
-            <div class="project-card reveal" data-id="calculator">
-                <img src="images/calculator.webp" alt="Calculator App" class="project-img" loading="lazy">
-                <h3>Calculator Dashboard</h3>
-                <p>A functional calculator utility application for quick mathematical operations with an OLED-inspired dark UI.</p>
-                <div class="tech-stack">
-                    <span class="tech-pill" style="color: #F7DF1E;">JavaScript</span>
-                    <span class="tech-pill" style="color: #FFD43B;">Python</span>
-                    <span class="tech-pill" style="color: #E34F26;">HTML/CSS</span>
-                </div>
-                <div class="project-links">
-                    <button class="btn btn-primary btn-details"
-                        style="padding: 8px 20px; font-size: 13px;">Details</button>
-                    <a href="https://github.com/luckyyyroyyy/Calculator--python.git" target="_blank" class="btn btn-outline"
-                        style="padding: 8px 20px; font-size: 13px;"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-
         </div>
+
+        <!-- Additional Interactive Utilities & Projects -->
+        <div class="utilities-wrapper reveal" style="margin-top: 50px;">
+            <h3 style="text-align: center; font-size: 20px; color: var(--text-main); margin-bottom: 25px;"><i class="fas fa-layer-group" style="color: var(--primary-red);"></i> Interactive Utilities & APIs</h3>
+            <div class="utilities-grid">
+                <!-- Weather App -->
+                <div class="utility-card" data-id="weather-app">
+                    <div class="utility-content">
+                        <h4><i class="fas fa-cloud-sun" style="color: #4FC08D;"></i> Weather App</h4>
+                        <p>Dynamic atmospheric dashboard fetching live global forecasts through external RESTful OpenWeatherMap endpoints.</p>
+                        <div class="utility-tags">
+                            <span>REST API</span>
+                            <span>Python / Flask</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="utility-actions">
+                        <button class="btn btn-outline btn-details" style="padding: 6px 14px; font-size: 12px;">Details</button>
+                        <a href="https://github.com/luckyyyroyyy/weather-app-api.git" target="_blank" class="utility-gh-link" title="GitHub Repo"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <!-- Calculator Dashboard -->
+                <div class="utility-card" data-id="calculator">
+                    <div class="utility-content">
+                        <h4><i class="fas fa-calculator" style="color: var(--primary-red);"></i> Calculator Dashboard</h4>
+                        <p>Modern OLED-themed mathematical calculator utility with memory registers, keyboard shortcuts, and responsive UI.</p>
+                        <div class="utility-tags">
+                            <span>JavaScript</span>
+                            <span>DOM API</span>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                    <div class="utility-actions">
+                        <button class="btn btn-outline btn-details" style="padding: 6px 14px; font-size: 12px;">Details</button>
+                        <a href="https://github.com/luckyyyroyyy/Calculator--python.git" target="_blank" class="utility-gh-link" title="GitHub Repo"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
     </section>
 
     <!-- Education Section -->
@@ -940,7 +959,7 @@
     </section>
 
     <footer>
-        <p>&copy; 2026 Lucky Roy M &mdash; Web Developer & Graphic Designer</p>
+        <p>&copy; 2026 Lucky Roy M &mdash; Software Engineer | Full-Stack Developer</p>
     </footer>
 
     <!-- Project Modal -->
@@ -954,6 +973,7 @@
                 <!-- Tech stack appended via JS -->
             </div>
             <div class="project-links">
+                <a id="modal-demo" href="#" target="_blank" class="btn btn-primary" style="display: none;"><i class="fas fa-external-link-alt"></i> Live Demo</a>
                 <a id="modal-github" href="#" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i>
                     GitHub Repo</a>
             </div>
